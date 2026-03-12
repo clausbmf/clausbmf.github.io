@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>clausbmf — projects</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #0a0a0f;
+      color: #e0e0e0;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      min-height: 100vh;
+      padding: 60px 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 300;
+      letter-spacing: 0.15em;
+      color: #ffffff;
+    }
+
+    header h1 span {
+      color: #f7931a;
+      font-weight: 600;
+    }
+
+    header p {
+      margin-top: 8px;
+      font-size: 0.85rem;
+      color: #555;
+      letter-spacing: 0.1em;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 28px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: #111118;
+      border: 1px solid #1e1e2e;
+      border-radius: 14px;
+      overflow: hidden;
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: #f7931a55;
+      box-shadow: 0 12px 40px #f7931a18;
+    }
+
+    .thumbnail {
+      width: 100%;
+      aspect-ratio: 16/9;
+      display: block;
+    }
+
+    .card-body {
+      padding: 18px 20px 20px;
+    }
+
+    .card-body h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #f0f0f0;
+      margin-bottom: 6px;
+    }
+
+    .card-body p {
+      font-size: 0.8rem;
+      color: #666;
+      line-height: 1.5;
+    }
+
+    .tag {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      background: #f7931a22;
+      color: #f7931a;
+      border: 1px solid #f7931a44;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1><span>clausbmf</span> — projects</h1>
+    <p>github.com/clausbmf</p>
+  </header>
+
+  <div class="grid">
+
+    <!-- Project 1: Bitcoin Humpback Whale Alert -->
+    <a class="card" href="https://clausbmf.github.io/bitcoin-whale-alert/" target="_blank" rel="noopener">
+      <svg class="thumbnail" viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg">
+        <!-- Background -->
+        <rect width="480" height="270" fill="#0d1117"/>
+
+        <!-- Top price bar -->
+        <rect x="0" y="0" width="480" height="44" fill="#111820"/>
+        <text x="20" y="14" fill="#888" font-size="8" font-family="monospace">&#x20BF; BITCOIN / USD</text>
+        <text x="20" y="34" fill="#f7931a" font-size="20" font-weight="bold" font-family="monospace">$69,831</text>
+        <rect x="190" y="14" width="70" height="20" rx="4" fill="#1a3a2a"/>
+        <text x="225" y="27" fill="#00e676" font-size="9" font-family="monospace" text-anchor="middle">+0.39%</text>
+        <text x="380" y="14" fill="#888" font-size="8" font-family="monospace">24H VOLUME</text>
+        <text x="380" y="34" fill="#ccc" font-size="11" font-family="monospace">$45.82B</text>
+
+        <!-- Whale icon -->
+        <text x="240" y="85" font-size="24" text-anchor="middle" font-family="serif">&#x1F433;</text>
+
+        <!-- Title -->
+        <text x="240" y="110" fill="#f7931a" font-size="14" font-weight="bold" font-family="monospace" text-anchor="middle" letter-spacing="2">BITCOIN HUMPBACK</text>
+        <text x="240" y="128" fill="#f7931a" font-size="14" font-weight="bold" font-family="monospace" text-anchor="middle" letter-spacing="2">WHALE ALERT</text>
+
+        <!-- Subtitle -->
+        <text x="240" y="144" fill="#445" font-size="7" font-family="sans-serif" text-anchor="middle">Spot the humpbacks before the waves hit the market</text>
+
+        <!-- LIVE FEED pill -->
+        <rect x="186" y="152" width="108" height="18" rx="9" fill="#1a3a2a" stroke="#00e67644" stroke-width="1"/>
+        <circle cx="200" cy="161" r="3" fill="#00e676"/>
+        <text x="244" y="165" fill="#00e676" font-size="8" font-family="monospace" text-anchor="middle">&#x25CF; LIVE FEED</text>
+
+        <!-- Stats row -->
+        <rect x="14" y="180" width="136" height="38" rx="6" fill="#151c28"/>
+        <text x="34" y="196" fill="#f7931a" font-size="14" font-weight="bold" font-family="monospace">0</text>
+        <text x="34" y="209" fill="#445" font-size="7" font-family="monospace">WHALES TODAY</text>
+
+        <rect x="158" y="180" width="140" height="38" rx="6" fill="#151c28"/>
+        <text x="168" y="196" fill="#f7931a" font-size="10" font-weight="bold" font-family="monospace">&#x20BF; 177.5876</text>
+        <text x="168" y="209" fill="#445" font-size="7" font-family="monospace">BIGGEST MOVE</text>
+
+        <rect x="306" y="180" width="160" height="38" rx="6" fill="#151c28"/>
+        <text x="316" y="196" fill="#aaa" font-size="10" font-family="monospace">&#x2014;</text>
+        <text x="316" y="209" fill="#445" font-size="7" font-family="monospace">TOTAL BTC MOVED</text>
+
+        <!-- Bottom stat strip -->
+        <rect x="14" y="228" width="98" height="26" rx="4" fill="#151c28"/>
+        <text x="16" y="238" fill="#445" font-size="6" font-family="monospace">BTC PRICE</text>
+        <text x="63" y="249" fill="#f7931a" font-size="9" font-family="monospace" text-anchor="middle">$69,820</text>
+
+        <rect x="120" y="228" width="90" height="26" rx="4" fill="#151c28"/>
+        <text x="122" y="238" fill="#445" font-size="6" font-family="monospace">WHALES FOUND</text>
+        <text x="165" y="249" fill="#fff" font-size="11" font-weight="bold" font-family="monospace" text-anchor="middle">2</text>
+
+        <rect x="218" y="228" width="114" height="26" rx="4" fill="#151c28"/>
+        <text x="220" y="238" fill="#445" font-size="6" font-family="monospace">LAST UPDATED</text>
+        <text x="275" y="249" fill="#ccc" font-size="8" font-family="monospace" text-anchor="middle">09:36:03 AM</text>
+
+        <rect x="340" y="228" width="128" height="26" rx="4" fill="#151c28"/>
+        <text x="342" y="238" fill="#445" font-size="6" font-family="monospace">SINCE LAST WHALE</text>
+        <text x="404" y="249" fill="#f7931a" font-size="10" font-weight="bold" font-family="monospace" text-anchor="middle">14:58:03</text>
+      </svg>
+
+      <div class="card-body">
+        <h2>Bitcoin Humpback Whale Alert</h2>
+        <p>find bitcoin whales</p>
+        <span class="tag">Bitcoin · Live Data</span>
+      </div>
+    </a>
+
+    <!-- Project 2: Ordinals Wallet Inspector -->
+    <a class="card" href="https://clausbmf.github.io/Sat-Indexer/" target="_blank" rel="noopener">
+      <svg class="thumbnail" viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg">
+        <!-- Background -->
+        <rect width="480" height="270" fill="#111118"/>
+
+        <!-- Title -->
+        <text x="20" y="36" fill="#ffffff" font-size="22" font-weight="bold" font-family="sans-serif">Where's My </text>
+        <text x="178" y="36" fill="#f7931a" font-size="22" font-weight="bold" font-family="sans-serif">Money?</text>
+        <text x="20" y="54" fill="#888" font-size="9" font-family="sans-serif">Find BTC trapped inside Ordinals</text>
+
+        <!-- Wallet connect bar -->
+        <rect x="20" y="64" width="440" height="28" rx="6" fill="#1a1a28" stroke="#2a2a3e" stroke-width="1"/>
+        <text x="30" y="81" fill="#555" font-size="7" font-family="monospace">CONNECT WALLET</text>
+        <rect x="110" y="69" width="44" height="16" rx="4" fill="#2a2a3e" stroke="#444" stroke-width="1"/>
+        <text x="132" y="81" fill="#ccc" font-size="7" font-family="sans-serif" text-anchor="middle">Xverse</text>
+        <rect x="160" y="69" width="44" height="16" rx="4" fill="#2a2a3e" stroke="#444" stroke-width="1"/>
+        <text x="182" y="81" fill="#ccc" font-size="7" font-family="sans-serif" text-anchor="middle">UniSat</text>
+        <rect x="210" y="69" width="44" height="16" rx="4" fill="#2a2a3e" stroke="#444" stroke-width="1"/>
+        <text x="232" y="81" fill="#ccc" font-size="7" font-family="sans-serif" text-anchor="middle">OP_NET</text>
+
+        <!-- Address input -->
+        <rect x="20" y="100" width="440" height="28" rx="6" fill="#1a1a28" stroke="#2a2a3e" stroke-width="1"/>
+        <text x="30" y="112" fill="#444" font-size="6" font-family="monospace">BITCOIN TAPROOT ADDRESS (BC1P)</text>
+        <text x="30" y="123" fill="#666" font-size="7" font-family="monospace">bc1pkaleu28y3juzt4lhsya88s5sq...</text>
+        <rect x="408" y="105" width="46" height="18" rx="4" fill="#f7931a"/>
+        <text x="431" y="118" fill="#000" font-size="8" font-weight="bold" font-family="sans-serif" text-anchor="middle">Analyze</text>
+
+        <!-- Stats row -->
+        <rect x="20" y="138" width="440" height="40" rx="6" fill="#1a1a28" stroke="#2a2a3e" stroke-width="1"/>
+        <text x="30" y="152" fill="#f7931a" font-size="10" font-weight="bold" font-family="monospace">405,502</text>
+        <text x="30" y="163" fill="#555" font-size="6" font-family="monospace">TOTAL SATS</text>
+        <text x="100" y="152" fill="#ccc" font-size="10" font-weight="bold" font-family="monospace">434</text>
+        <text x="100" y="163" fill="#555" font-size="6" font-family="monospace">UTXOS</text>
+        <text x="145" y="152" fill="#a78bfa" font-size="10" font-weight="bold" font-family="monospace">348</text>
+        <text x="145" y="163" fill="#555" font-size="6" font-family="monospace">INSCR.</text>
+        <text x="195" y="152" fill="#38bdf8" font-size="10" font-weight="bold" font-family="monospace">94</text>
+        <text x="195" y="163" fill="#555" font-size="6" font-family="monospace">CLEAN</text>
+        <text x="235" y="152" fill="#fb923c" font-size="10" font-weight="bold" font-family="monospace">10</text>
+        <text x="235" y="163" fill="#555" font-size="6" font-family="monospace">FAT ORD.</text>
+        <text x="285" y="152" fill="#a78bfa" font-size="10" font-weight="bold" font-family="monospace">0</text>
+        <text x="285" y="163" fill="#555" font-size="6" font-family="monospace">WHALE</text>
+        <text x="330" y="152" fill="#00e676" font-size="10" font-weight="bold" font-family="monospace">0.00258</text>
+        <text x="330" y="163" fill="#555" font-size="6" font-family="monospace">BTC IN ORD.</text>
+
+        <!-- UTXO table header -->
+        <rect x="20" y="186" width="440" height="18" rx="4" fill="#1a1a28" stroke="#2a2a3e" stroke-width="1"/>
+        <text x="28" y="199" fill="#888" font-size="7" font-family="monospace">UTXOS — 434 OF 434</text>
+        <rect x="28" y="192" width="36" height="10" rx="3" fill="#2a2a3e"/>
+        <text x="46" y="200" fill="#aaa" font-size="6" font-family="sans-serif" text-anchor="middle">Junk</text>
+        <rect x="70" y="192" width="36" height="10" rx="3" fill="#2a2a3e"/>
+        <text x="88" y="200" fill="#aaa" font-size="6" font-family="sans-serif" text-anchor="middle">All</text>
+
+        <!-- Table rows -->
+        <rect x="20" y="208" width="440" height="14" rx="2" fill="#16161e"/>
+        <rect x="28" y="211" width="8" height="8" rx="1" fill="#2a2a3e"/>
+        <text x="44" y="220" fill="#888" font-size="7" font-family="monospace">32,454 sats</text>
+        <text x="150" y="220" fill="#555" font-size="7" font-family="monospace">—</text>
+        <rect x="195" y="212" width="42" height="9" rx="3" fill="#2a2a3e"/>
+        <text x="216" y="220" fill="#888" font-size="6" font-family="monospace" text-anchor="middle">COMMON</text>
+
+        <rect x="20" y="225" width="440" height="14" rx="2" fill="#1a1a28"/>
+        <rect x="28" y="228" width="8" height="8" rx="1" fill="#2a2a3e"/>
+        <text x="44" y="237" fill="#888" font-size="7" font-family="monospace">10,000 sats</text>
+        <text x="150" y="237" fill="#a78bfa" font-size="7" font-family="monospace">inscribed</text>
+        <rect x="195" y="229" width="42" height="9" rx="3" fill="#2a2a3e"/>
+        <text x="216" y="237" fill="#888" font-size="6" font-family="monospace" text-anchor="middle">COMMON</text>
+        <rect x="320" y="229" width="52" height="9" rx="3" fill="#f7931a33" stroke="#f7931a55" stroke-width="1"/>
+        <text x="346" y="237" fill="#f7931a" font-size="6" font-family="monospace" text-anchor="middle">FAT ORDINAL</text>
+
+        <rect x="20" y="242" width="440" height="14" rx="2" fill="#16161e"/>
+        <rect x="28" y="245" width="8" height="8" rx="1" fill="#2a2a3e"/>
+        <text x="44" y="254" fill="#888" font-size="7" font-family="monospace">10,000 sats</text>
+        <text x="150" y="254" fill="#a78bfa" font-size="7" font-family="monospace">inscribed</text>
+        <rect x="195" y="246" width="42" height="9" rx="3" fill="#2a2a3e"/>
+        <text x="216" y="254" fill="#888" font-size="6" font-family="monospace" text-anchor="middle">COMMON</text>
+        <rect x="320" y="246" width="52" height="9" rx="3" fill="#f7931a33" stroke="#f7931a55" stroke-width="1"/>
+        <text x="346" y="254" fill="#f7931a" font-size="6" font-family="monospace" text-anchor="middle">FAT ORDINAL</text>
+      </svg>
+
+      <div class="card-body">
+        <h2>Ordinals Wallet Inspector</h2>
+        <p>Find BTC trapped inside Ordinals</p>
+        <span class="tag">Ordinals · Bitcoin</span>
+      </div>
+    </a>
+
+    <!-- Project 3: Pixel Journey Whale Tracker -->
+    <a class="card" href="https://clausbmf.github.io/WAX-whale-tracker-PXJ-WPIXAL/whale-tracker.html" target="_blank" rel="noopener">
+      <svg class="thumbnail" viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg">
+        <!-- Background -->
+        <rect width="480" height="270" fill="#0d0d14"/>
+
+        <!-- Header bar -->
+        <rect x="0" y="0" width="480" height="36" fill="#111118" stroke="#1e1e2e" stroke-width="1"/>
+        <!-- Logo icon -->
+        <rect x="12" y="8" width="20" height="20" rx="4" fill="#f7931a"/>
+        <rect x="15" y="11" width="6" height="6" rx="1" fill="#000"/>
+        <rect x="23" y="11" width="6" height="6" rx="1" fill="#000"/>
+        <rect x="15" y="19" width="14" height="6" rx="1" fill="#000"/>
+        <!-- Title -->
+        <text x="38" y="20" fill="#ffffff" font-size="10" font-weight="bold" font-family="sans-serif">Pixel Journey Whale Tracker</text>
+        <text x="38" y="31" fill="#555" font-size="6" font-family="sans-serif">Token Transfers · NFT Movements · DEX Activity · WAX Blockchain</text>
+        <!-- Nav tabs -->
+        <text x="350" y="22" fill="#888" font-size="8" font-family="monospace">NFT Transfers</text>
+        <rect x="430" y="10" width="6" height="6" rx="1" fill="#22d3ee"/>
+        <text x="440" y="22" fill="#22d3ee" font-size="8" font-weight="bold" font-family="monospace">Whale Tracker</text>
+
+        <!-- Stats bar -->
+        <rect x="0" y="36" width="480" height="16" fill="#0a0a10"/>
+        <text x="12" y="47" fill="#555" font-size="6" font-family="monospace">PXJ Price: —</text>
+        <text x="90" y="47" fill="#888" font-size="6" font-family="monospace">WAX/USD:</text>
+        <text x="130" y="47" fill="#22d3ee" font-size="6" font-weight="bold" font-family="monospace">$0.0064</text>
+        <text x="185" y="47" fill="#555" font-size="6" font-family="monospace">24h Vol: —</text>
+        <text x="260" y="47" fill="#555" font-size="6" font-family="monospace">Market: —</text>
+        <rect x="0" y="52" width="480" height="12" fill="#1a0a0a"/>
+        <rect x="8" y="54" width="40" height="8" rx="2" fill="#f7931a22" stroke="#f7931a55" stroke-width="1"/>
+        <text x="28" y="61" fill="#f7931a" font-size="6" font-family="monospace" text-anchor="middle">WHALES</text>
+        <text x="55" y="61" fill="#888" font-size="6" font-family="monospace">storing live...</text>
+
+        <!-- Stat cards row -->
+        <rect x="12" y="70" width="70" height="42" rx="4" fill="#111118" stroke="#1e1e2e" stroke-width="1"/>
+        <text x="18" y="81" fill="#666" font-size="5.5" font-family="monospace">TOKEN WHALES</text>
+        <text x="18" y="97" fill="#ffffff" font-size="16" font-weight="bold" font-family="monospace">0</text>
+        <text x="18" y="108" fill="#555" font-size="5" font-family="monospace">large PXJ/WPIXAL txs</text>
+
+        <rect x="88" y="70" width="80" height="42" rx="4" fill="#111118" stroke="#1e1e2e" stroke-width="1"/>
+        <text x="94" y="81" fill="#666" font-size="5.5" font-family="monospace">BIGGEST TOKEN TX</text>
+        <text x="94" y="97" fill="#f7931a" font-size="11" font-weight="bold" font-family="monospace">131.0K PXJ</text>
+        <text x="94" y="108" fill="#555" font-size="5" font-family="monospace">single transfer</text>
+
+        <rect x="174" y="70" width="70" height="42" rx="4" fill="#111118" stroke="#1e1e2e" stroke-width="1"/>
+        <text x="180" y="81" fill="#666" font-size="5.5" font-family="monospace">NFT WHALES</text>
+        <text x="180" y="97" fill="#ffffff" font-size="16" font-weight="bold" font-family="monospace">0</text>
+        <text x="180" y="108" fill="#555" font-size="5" font-family="monospace">big NFT batch txs</text>
+
+        <rect x="250" y="70" width="72" height="42" rx="4" fill="#111118" stroke="#1e1e2e" stroke-width="1"/>
+        <text x="256" y="81" fill="#666" font-size="5.5" font-family="monospace">MOST NFTS IN TX</text>
+        <text x="256" y="97" fill="#22d3ee" font-size="16" font-weight="bold" font-family="monospace">2</text>
+        <text x="256" y="108" fill="#555" font-size="5" font-family="monospace">assets in one transfer</text>
+
+        <rect x="328" y="70" width="64" height="42" rx="4" fill="#111118" stroke="#1e1e2e" stroke-width="1"/>
+        <text x="334" y="81" fill="#666" font-size="5.5" font-family="monospace">DEX WHALES</text>
+        <text x="334" y="97" fill="#ffffff" font-size="16" font-weight="bold" font-family="monospace">0</text>
+        <text x="334" y="108" fill="#555" font-size="5" font-family="monospace">large swap events</text>
+
+        <rect x="398" y="70" width="70" height="42" rx="4" fill="#111118" stroke="#1e1e2e" stroke-width="1"/>
+        <text x="404" y="81" fill="#666" font-size="5.5" font-family="monospace">LAST ACTIVITY</text>
+        <text x="404" y="97" fill="#ffffff" font-size="11" font-weight="bold" font-family="monospace">1h ago</text>
+        <text x="404" y="108" fill="#555" font-size="5" font-family="monospace">most recent event</text>
+
+        <!-- Tabs -->
+        <rect x="12" y="120" width="480" height="18" rx="0" fill="#0d0d14"/>
+        <rect x="12" y="120" width="80" height="18" rx="3" fill="#1a1a28" stroke="#2a2a3e" stroke-width="1"/>
+        <text x="52" y="132" fill="#ccc" font-size="7" font-family="sans-serif" text-anchor="middle">Token Transfers</text>
+        <rect x="8" y="122" width="6" height="6" rx="1" fill="#f7931a"/>
+        <rect x="98" y="120" width="74" height="18" rx="3" fill="#111118" stroke="#1e1e2e" stroke-width="1"/>
+        <text x="135" y="132" fill="#666" font-size="7" font-family="sans-serif" text-anchor="middle">NFT Transfers</text>
+        <rect x="178" y="120" width="66" height="18" rx="3" fill="#111118" stroke="#1e1e2e" stroke-width="1"/>
+        <text x="211" y="132" fill="#666" font-size="7" font-family="sans-serif" text-anchor="middle">DEX Activity</text>
+        <rect x="250" y="120" width="66" height="18" rx="3" fill="#111118" stroke="#1e1e2e" stroke-width="1"/>
+        <text x="283" y="132" fill="#666" font-size="7" font-family="sans-serif" text-anchor="middle">Leaderboard</text>
+
+        <!-- Chart area -->
+        <rect x="12" y="142" width="456" height="30" rx="3" fill="#0d0d14" stroke="#1e1e2e" stroke-width="1"/>
+        <text x="20" y="153" fill="#444" font-size="6" font-family="monospace">TOKEN TRANSFER VOLUME — LAST 24H (HOURLY)</text>
+        <rect x="430" y="148" width="20" height="18" rx="1" fill="#f7931a"/>
+        <line x1="20" y1="165" x2="425" y2="165" stroke="#1e1e2e" stroke-width="1"/>
+        <text x="20" y="172" fill="#333" font-size="5" font-family="monospace">24h ago</text>
+        <text x="215" y="172" fill="#333" font-size="5" font-family="monospace">12h ago</text>
+        <text x="440" y="172" fill="#333" font-size="5" font-family="monospace">now</text>
+
+        <!-- Transaction rows -->
+        <rect x="12" y="178" width="456" height="26" rx="3" fill="#111118" stroke="#1e1e2e" stroke-width="1"/>
+        <rect x="20" y="183" width="50" height="12" rx="6" fill="#f7931a22" stroke="#f7931a55" stroke-width="1"/>
+        <text x="45" y="192" fill="#f7931a" font-size="6" font-family="monospace" text-anchor="middle">wallet.taco</text>
+        <text x="78" y="192" fill="#555" font-size="7" font-family="monospace">→</text>
+        <rect x="86" y="183" width="46" height="12" rx="6" fill="#22d3ee22" stroke="#22d3ee55" stroke-width="1"/>
+        <text x="109" y="192" fill="#22d3ee" font-size="6" font-family="monospace" text-anchor="middle">b32ba.wam</text>
+        <text x="370" y="189" fill="#22d3ee" font-size="8" font-weight="bold" font-family="monospace" text-anchor="end">0.02818802 WPIXAL</text>
+        <text x="460" y="189" fill="#555" font-size="6" font-family="monospace" text-anchor="end">1h ago</text>
+
+        <rect x="12" y="208" width="456" height="26" rx="3" fill="#16161e" stroke="#1e1e2e" stroke-width="1"/>
+        <rect x="20" y="213" width="50" height="12" rx="6" fill="#f7931a22" stroke="#f7931a55" stroke-width="1"/>
+        <text x="45" y="222" fill="#f7931a" font-size="6" font-family="monospace" text-anchor="middle">wallet.taco</text>
+        <text x="78" y="222" fill="#555" font-size="7" font-family="monospace">→</text>
+        <rect x="86" y="213" width="46" height="12" rx="6" fill="#22d3ee22" stroke="#22d3ee55" stroke-width="1"/>
+        <text x="109" y="222" fill="#22d3ee" font-size="6" font-family="monospace" text-anchor="middle">b32ba.wam</text>
+        <text x="370" y="219" fill="#f7931a" font-size="8" font-weight="bold" font-family="monospace" text-anchor="end">130,952.25 PXJ</text>
+        <text x="460" y="219" fill="#555" font-size="6" font-family="monospace" text-anchor="end">1h ago</text>
+
+        <rect x="12" y="238" width="456" height="26" rx="3" fill="#111118" stroke="#1e1e2e" stroke-width="1"/>
+        <rect x="20" y="243" width="26" height="12" rx="6" fill="#22d3ee33" stroke="#22d3ee55" stroke-width="1"/>
+        <text x="33" y="252" fill="#22d3ee" font-size="6" font-family="monospace" text-anchor="middle">DEX</text>
+        <rect x="52" y="243" width="36" height="12" rx="6" fill="#1e1e2e" stroke="#2a2a3e" stroke-width="1"/>
+        <text x="70" y="252" fill="#aaa" font-size="6" font-family="monospace" text-anchor="middle">cats.gm</text>
+        <text x="94" y="252" fill="#555" font-size="7" font-family="monospace">→</text>
+        <rect x="102" y="243" width="50" height="12" rx="6" fill="#1e1e2e" stroke="#2a2a3e" stroke-width="1"/>
+        <text x="127" y="252" fill="#aaa" font-size="6" font-family="monospace" text-anchor="middle">swap.alcor</text>
+        <text x="370" y="249" fill="#22d3ee" font-size="8" font-weight="bold" font-family="monospace" text-anchor="end">0.00291472 WPIXAL</text>
+        <text x="460" y="249" fill="#555" font-size="6" font-family="monospace" text-anchor="end">1h ago</text>
+      </svg>
+
+      <div class="card-body">
+        <h2>Pixel Journey Whale Tracker</h2>
+        <p>Token Transfers · NFT Movements · DEX Activity · WAX Blockchain</p>
+        <span class="tag">WAX · NFT · DEX</span>
+      </div>
+    </a>
+
+  </div>
+
+</body>
+</html>
